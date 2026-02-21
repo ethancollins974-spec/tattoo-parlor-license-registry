@@ -1,0 +1,1 @@
+# tattoo-parlor-license-registry
